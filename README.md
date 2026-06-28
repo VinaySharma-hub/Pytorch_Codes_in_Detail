@@ -1,58 +1,23 @@
 # 🚀 PyTorch Codes in Detail
 
-> A complete collection of PyTorch implementations from **basics to advanced**, with detailed explanations, mathematical intuition, and practical examples.
-
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![PyTorch](https://img.shields.io/badge/PyTorch-Latest-red.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
+> A comprehensive PyTorch repository covering Deep Learning, Computer Vision, NLP, Transformers, Vision-Language Models, and Generative AI with detailed code implementations and explanations.
 
 ---
 
-# 📖 About
+## 📖 About
 
-This repository is designed for anyone who wants to **master PyTorch** by understanding not only *how* to write code, but also *why* it works.
+This repository contains my complete PyTorch learning journey—from the fundamentals to advanced architectures.
 
-Unlike repositories that only provide code, this repository focuses on:
+Every notebook is written with the goal of understanding:
 
-- ✅ Line-by-line explanation
-- ✅ Mathematical intuition
-- ✅ Deep Learning concepts
-- ✅ PyTorch internals
-- ✅ Practical implementation
-- ✅ Best coding practices
-- ✅ Interview preparation
+- How the model works
+- Why it works
+- Mathematical intuition
+- PyTorch implementation
+- Best practices
+- Research insights
 
-Whether you're a beginner or preparing for AI/ML research, this repository aims to provide a complete PyTorch learning roadmap.
-
----
-
-# 🎯 What You'll Learn
-
-- Python for Deep Learning
-- Tensor Operations
-- Autograd
-- Computational Graph
-- Gradient Descent
-- Loss Functions
-- Optimizers
-- Data Loading
-- GPU Programming
-- Model Building
-- CNNs
-- RNNs
-- LSTMs
-- GRUs
-- Transformers
-- Vision Transformers
-- Attention Mechanism
-- Object Detection
-- Semantic Segmentation
-- Transfer Learning
-- Fine-tuning
-- Mixed Precision Training
-- Distributed Training
-- Model Saving & Loading
-- Deployment
+The repository will continuously grow with new architectures, papers, and projects.
 
 ---
 
@@ -60,108 +25,98 @@ Whether you're a beginner or preparing for AI/ML research, this repository aims 
 
 ```
 Pytorch_Codes_in_Detail/
+
 │
-├── 01_PyTorch_Basics/
+├── DL/
+│     ├── File1.ipynb
+│     ├── File2.ipynb
+│     ├── File3.ipynb
+│     └── ...
 │
-├── 02_Tensors/
+├── CNN/
+│     ├── File1.ipynb
+│     ├── File2.ipynb
+│     └── ...
 │
-├── 03_Autograd/
+├── Transformers/
+│     ├── File1.ipynb
+│     ├── File2.ipynb
+│     └── ...
 │
-├── 04_Computational_Graph/
+├── Vision_Transformers/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 05_Linear_Regression/
+├── Vision_Language_Models/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 06_Logistic_Regression/
+├── Generative_AI/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 07_Data_Loaders/
+├── Diffusion_Models/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 08_Neural_Networks/
+├── GANs/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 09_CNN/
+├── Self_Supervised_Learning/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 10_RNN/
+├── Object_Detection/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 11_LSTM/
+├── Segmentation/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 12_GRU/
+├── Medical_Imaging/
+│     ├── File1.ipynb
+│     └── ...
 │
-├── 13_Attention/
+├── Projects/
 │
-├── 14_Transformers/
-│
-├── 15_Vision_Transformers/
-│
-├── 16_Object_Detection/
-│
-├── 17_Segmentation/
-│
-├── 18_Transfer_Learning/
-│
-├── 19_Model_Deployment/
-│
-└── Projects/
+└── README.md
 ```
 
 ---
 
-# 📚 Learning Roadmap
+# 📚 Topics Covered
 
-## Phase 1 – PyTorch Fundamentals
+## Deep Learning
 
-- Installation
-- Tensor Creation
 - Tensor Operations
-- Tensor Broadcasting
-- Indexing
-- Reshaping
-- Matrix Operations
-
----
-
-## Phase 2 – Automatic Differentiation
-
-- Computational Graph
-- Backpropagation
-- Gradient Flow
-- Autograd Engine
-- Chain Rule
-
----
-
-## Phase 3 – Neural Networks
-
-- nn.Module
-- Forward Pass
-- Parameters
-- Activation Functions
-- Loss Functions
+- Autograd
+- Neural Networks
 - Optimizers
+- Loss Functions
+- Training Pipeline
+- GPU Training
+- Mixed Precision
 
 ---
 
-## Phase 4 – Computer Vision
+## Computer Vision
 
 - CNN
-- Pooling
-- Batch Normalization
-- Dropout
-- Residual Networks
+- AlexNet
+- VGG
+- GoogLeNet
+- ResNet
+- DenseNet
 - EfficientNet
+- ConvNeXt
 
 ---
 
-## Phase 5 – Sequential Models
+## Transformers
 
-- RNN
-- LSTM
-- GRU
-- Seq2Seq
-- Encoder-Decoder
-
----
-
-## Phase 6 – Transformers
-
+- Attention
 - Self Attention
 - Multi-Head Attention
 - Positional Encoding
@@ -169,53 +124,94 @@ Pytorch_Codes_in_Detail/
 - Decoder
 - BERT
 - GPT
-- Vision Transformers
+- T5
 
 ---
 
-## Phase 7 – Advanced Topics
+## Vision Transformers
 
-- Mixed Precision
-- Distributed Training
-- Transfer Learning
-- Fine-Tuning
-- TorchScript
-- ONNX
-- Model Quantization
+- ViT
+- DeiT
+- Swin Transformer
+- DINO
+- DINOv2
+- DINOv3
+
+---
+
+## Vision Language Models
+
+- CLIP
+- SigLIP
+- BLIP
+- BLIP-2
+- Flamingo
+- LLaVA
+- MiniGPT-4
+- Fuyu
+- Qwen-VL
+
+---
+
+## Generative AI
+
+- Autoencoders
+- Variational Autoencoders
+- GANs
+- Stable Diffusion
+- DDPM
+- Latent Diffusion
+- LoRA
+- DreamBooth
+
+---
+
+## Self-Supervised Learning
+
+- SimCLR
+- BYOL
+- MoCo
+- MAE
+- DINO
+
+---
+
+## Detection
+
+- Faster R-CNN
+- SSD
+- RetinaNet
+- YOLO
+- DETR
+
+---
+
+## Segmentation
+
+- FCN
+- U-Net
+- DeepLabV3
+- Mask R-CNN
+- SAM
+- UltraSAM
+
+---
+
+## Medical Imaging
+
+- MONAI
+- FetalCLIP
+- Ultrasound-CLIP
+- UltraSAM
+- Medical Foundation Models
 
 ---
 
 # 💻 Requirements
 
 ```bash
-Python >= 3.10
-
-PyTorch
-
-torchvision
-
-torchaudio
-
-numpy
-
-matplotlib
-
-pandas
-
-scikit-learn
-
-opencv-python
-
-tqdm
-
-jupyter
-```
-
-Install dependencies
-
-```bash
 pip install torch torchvision torchaudio
-pip install numpy matplotlib pandas scikit-learn opencv-python tqdm jupyter
+pip install numpy pandas matplotlib scikit-learn opencv-python tqdm jupyter
 ```
 
 ---
@@ -230,66 +226,39 @@ cd Pytorch_Codes_in_Detail
 
 ---
 
-# ⭐ Features
+# 🎯 Target Audience
 
-✔ Beginner Friendly
-
-✔ Research Oriented
-
-✔ Interview Focused
-
-✔ Mathematical Explanation
-
-✔ Detailed Comments
-
-✔ Clean Code
-
-✔ Practical Examples
-
-✔ Real Projects
-
-✔ GPU Support
-
-✔ Step-by-Step Learning
+- Beginners in PyTorch
+- Deep Learning Enthusiasts
+- AI Researchers
+- Computer Vision Engineers
+- NLP Engineers
+- Medical AI Researchers
+- Students preparing for Interviews
+- Kaggle Practitioners
 
 ---
 
-# 🎓 Who is this Repository For?
+# ⭐ Repository Goals
 
-- Students
-- AI/ML Beginners
-- Deep Learning Enthusiasts
-- Computer Vision Learners
-- NLP Learners
-- Research Interns
-- Placement Preparation
-- Interview Preparation
-- Kaggle Participants
+- Learn PyTorch from scratch
+- Understand deep learning mathematically
+- Reproduce research papers
+- Implement state-of-the-art models
+- Build end-to-end AI projects
+- Develop research-level coding skills
 
 ---
 
 # 🤝 Contributions
 
-Contributions are welcome!
+Contributions, suggestions, and improvements are always welcome.
 
-If you find any mistakes or have improvements:
-
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Open a Pull Request
+Feel free to open an issue or submit a pull request.
 
 ---
 
-# ⭐ Support
-
-If this repository helps you learn PyTorch, consider giving it a **⭐ Star**.
-
-It motivates further development and helps others discover the repository.
-
----
-
-# 📧 Author
+# 👨‍💻 Author
 
 **Vinay Sharma**
 
@@ -297,4 +266,4 @@ GitHub: https://github.com/VinaySharma-hub
 
 ---
 
-## Happy Learning! 🚀
+⭐ If you find this repository useful, consider giving it a star!
